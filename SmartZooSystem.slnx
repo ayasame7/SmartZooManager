@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SmartZooSystem.vcxproj" Id="0807df00-727d-4404-ad7c-f24245c0ceeb" />
+</Solution>
